@@ -25,7 +25,8 @@
             $opensilex.getResourceURI('images/logo-marque-inrae.png')
           "
           alt="Responsive image"
-        ></b-img> 
+        ></b-img>
+
         <p>
           {{ $t("LoginComponent.copyright.1" ) }}
           <br />
@@ -43,6 +44,7 @@
           })
           }}
         </p>
+ 
     </template>
   </opensilex-DefaultLoginComponent>
 </template>
@@ -62,9 +64,8 @@ export default class SixtineLoginComponent extends Vue {
   created() {
     this.versionInfo = this.$opensilex.versionInfo;
   }
-
-
-    getSIXTINEModuleVersion(){
+  
+  getSIXTINEModuleVersion(){
     for(let module_version_index in this.versionInfo.modules_version){
       let module = this.versionInfo.modules_version[module_version_index]
 
@@ -75,6 +76,7 @@ export default class SixtineLoginComponent extends Vue {
     }
     return 'Version undefined'
   }
+
 
 }
 </script>
