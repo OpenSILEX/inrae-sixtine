@@ -10,7 +10,17 @@
         "menu": {
             "devices": "Equipements",
             "facilities": "Installations"
+            },
+        "login": {
+            "copyright": {
+                "1": "Sixtine - Système d’Information pour les unités eXpérimenTales du végétal INraE",
+                "2": "Version {version} ",
+                "3": "Basé sur OpenSILEX version {version}",
+                "4": "Copyright ©2026 - INRAE"
+            },
+            "errors": {
+                "invalid-credentials": "Identifiants invalides"
             }
         }
-
+    }
 }

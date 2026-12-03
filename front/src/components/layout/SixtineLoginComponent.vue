@@ -19,7 +19,7 @@
     </template>
     <template v-slot:loginFooter> 
         <b-img
-          class="w-75"
+          class="w-55"
           center
           :src="
             $opensilex.getResourceURI('images/logo-marque-inrae.png')

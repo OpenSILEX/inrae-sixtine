@@ -10,7 +10,18 @@
         "menu": {
             "devices": "Devices",
             "facilities": "Facilities"
+            },
+        "login": {
+            "copyright": { 
+                "1": "Sixtine - Information System for eXperimental plant units at INraE",
+                "2": "Version {version}",
+                "3": "Based on OpenSILEX version {version}",
+                "4": "Copyright ©2026 INRAE"
+            },
+            "errors": {
+                "invalid-credentials": "Invalid credentials"
             }
         }
+    }
 
 }
