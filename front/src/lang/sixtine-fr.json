@@ -12,21 +12,6 @@
             "facilities": "Installations"
             },
         "login": {
-            "input": {
-                "email": "Email ou URI",
-                "password": "Mot de passe"
-            },
-            "validation": {
-                "email": "email ou URI",
-                "password": "mot de passe"
-            },
-            "remember-me": "Se souvenir de moi",
-            "button": {
-                "login": "Connexion"
-            },
-            "errors": {
-                "invalid-credentials": "Identifiants invalides"
-            },
             "copyright": {
                 "1": "Sixtine - Système d’Information pour les unités eXpérimenTales du végétal INraE",
                 "2": "Version {version} ",

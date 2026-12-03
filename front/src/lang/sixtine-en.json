@@ -12,26 +12,11 @@
             "facilities": "Facilities"
             },
         "login": {
-            "input": {
-                "email": "Email or URI",
-                "password": "Password"
-            },
-            "validation": {
-                "email": "email or URI",
-                "password": "password"
-            },
-            "remember-me": "Remember Me",
-            "button": {
-                "login": "Login"
-            },
             "copyright": { 
                 "1": "Sixtine - Information System for eXperimental plant units at INraE",
                 "2": "Version {version}",
                 "3": "Based on OpenSILEX version {version}",
                 "4": "Copyright ©2026 INRAE"
-            },
-            "errors": {
-                "invalid-credentials": "Invalid credentials"
             }
         }
     }
