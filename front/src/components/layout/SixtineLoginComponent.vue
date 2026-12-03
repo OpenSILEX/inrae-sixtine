@@ -29,7 +29,7 @@
 
         <br/>
         <p>
-          {{ $t("LoginComponent.copyright.1" ) }}
+          <!-- {{ $t("LoginComponent.copyright.1" ) }} -->
           <br />
           {{ $t("LoginComponent.copyright.2", {
           version: getSIXTINEModuleVersion()
