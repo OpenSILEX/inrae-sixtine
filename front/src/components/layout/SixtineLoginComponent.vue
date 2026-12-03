@@ -29,18 +29,18 @@
 
         <br/>
         <p>
-          {{ $t("SixtineLoginComponent.copyright.1" ) }}
+          {{ $t("LoginComponent.copyright.1" ) }}
           <br />
-          {{ $t("SixtineLoginComponent.copyright.2", {
+          {{ $t("LoginComponent.copyright.2", {
           version: getSIXTINEModuleVersion()
           }) }}
           <br />
-          {{ $t("SixtineLoginComponent.copyright.3", {
+          {{ $t("LoginComponent.copyright.3", {
           version: versionInfo.version
           }) }}
           <br />
           {{
-          $t("SixtineLoginComponent.copyright.4", {
+          $t("LoginComponent.copyright.4", {
           version: versionInfo.version
           })
           }}
@@ -87,7 +87,7 @@ export default class SixtineLoginComponent extends Vue {
  
 <i18n>
 en:
-  SixtineLoginComponent:
+  LoginComponent:
     selectLoginMethod: Select login method
     passwordConnectionTitle: Connect with password
     forgotPassword: Forgot password ?
@@ -97,10 +97,11 @@ en:
       3: Based on OpenSILEX version {version}
       4: Copyright ©2026 INRAE
 fr:
-  SixtineLoginComponent:
+  LoginComponent:
     selectLoginMethod: Choisir la méthode de connexion
     passwordConnectionTitle: Connexion par mot de passe
     forgotPassword: Mot de passe oublié ?
+    copyright: 
       1: Sixtine - Système d’Information pour les unités eXpérimenTales du végétal INraE
       2: Version {version}
       3: Basé sur OpenSILEX version {version}
