@@ -3,22 +3,20 @@
         "welcome-message": "Welcome to Sixtine",
         "title": "Information System for INRAE experimental units",
         "login": {
-            "info": "Please enter your identifiers to login"
-        }
-    },
-    "component": {
-        "menu": {
-            "devices": "Devices",
-            "facilities": "Facilities"
-            },
-        "login": {
-            "copyright": { 
+            "info": "Please enter your identifiers to login",
+             "copyright": { 
                 "1": "Sixtine - Information System for eXperimental plant units at INraE",
                 "2": "Version {version}",
                 "3": "Based on OpenSILEX version {version}",
                 "4": "Copyright ©2026 INRAE"
             }
         }
+    },
+    "component": {
+        "menu": {
+            "devices": "Devices",
+            "facilities": "Facilities"
+            }
     }
 
 }

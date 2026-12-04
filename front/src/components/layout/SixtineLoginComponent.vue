@@ -29,18 +29,18 @@
 
         <br/>
         <p>
-          <!-- {{ $t("LoginComponent.copyright.1" ) }} -->
+          {{ $t("sixtine.login..copyright.1" ) }}
           <br />
-          {{ $t("LoginComponent.copyright.2", {
+          {{ $t("sixtine.login.copyright.2", {
           version: getSIXTINEModuleVersion()
           }) }}
           <br />
-          {{ $t("LoginComponent.copyright.3", {
+          {{ $t("sixtine.login.copyright.3", {
           version: versionInfo.version
           }) }}
           <br />
           {{
-          $t("LoginComponent.copyright.4", {
+          $t("sixtine.login.copyright.4", {
           version: versionInfo.version
           })
           }}
