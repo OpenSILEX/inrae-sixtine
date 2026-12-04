@@ -24,4 +24,21 @@ module.exports = {
             minimizer: [new TerserPlugin()]
         }
     }
+    // },
+    // chainWebpack: config => {
+    //     // Compile les blocs <i18n> (YAML) des composants .vue, comme dans opensilex-front.
+    //     // Le loader renseigne component.options.__i18n, que le cœur fusionne dans l'i18n
+    //     // global au chargement du module (OpenSilexVuePlugin.loadComponentTranslations).
+    //     // Les loaders s'exécutent de bas en haut : yaml-loader puis vue-i18n-loader.
+    //     config.module
+    //         .rule("i18n")
+    //         .resourceQuery(/blockType=i18n/)
+    //         .type('javascript/auto')
+    //         .use("i18n")
+    //         .loader("@kazupon/vue-i18n-loader")
+    //         .end()
+    //         .use('yaml')
+    //         .loader('yaml-loader')
+    //         .end()
+    // }
 };

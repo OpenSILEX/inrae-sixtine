@@ -29,7 +29,7 @@
 
         <br/>
         <p>
-          {{ $t("sixtine.login..copyright.1" ) }}
+          {{ $t("sixtine.login.copyright.1" ) }}
           <br />
           {{ $t("sixtine.login.copyright.2", {
           version: getSIXTINEModuleVersion()
@@ -85,7 +85,7 @@ export default class SixtineLoginComponent extends Vue {
 <style scoped lang="scss">
 </style>
  
-<i18n>
+<!-- <i18n>
 en:
   LoginComponent:
     selectLoginMethod: Select login method
@@ -106,4 +106,4 @@ fr:
       2: Version {version}
       3: Basé sur OpenSILEX version {version}
       4: Copyright ©2026 - INRAE
-</i18n>
+</i18n> -->
