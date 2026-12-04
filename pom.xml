@@ -17,7 +17,7 @@
     <artifactId>inrae-sixtine</artifactId>
     <packaging>jar</packaging>
     <name>inrae-sixtine</name>
-    <version>1.5.3.1</version>
+    <version>1.5.4</version>
 
     <properties>
         <revision>BUILD-SNAPSHOT</revision>
